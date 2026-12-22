@@ -30,7 +30,7 @@ Before you install:
 - Tested on Omarchy 4.6.1. It holds only colors, pictures and films, no programs, so it cannot crash your session.
 - The download is large, about 110 MB, because of the films.
 - Moving backgrounds use the graphics card and some battery. Use the still pictures if you notice it, or the setting below.
-- The slider and the clear letters in the tour are two separate, optional programs; the clear letters are not released yet. The theme works without them.
+- The slider and the clear letters in the tour are two separate, optional programs. The theme works without them.
 
 ## Backgrounds
 
