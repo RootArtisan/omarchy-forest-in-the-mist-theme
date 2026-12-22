@@ -55,7 +55,7 @@ battery_mode = "poster"
 
 The preview shows the terminal partly see-through. A theme cannot set this by itself; the slider in the bar is a separate plugin made for it, [Window transparency](https://github.com/RootArtisan/omarchy-window-transparency). With the plugin on, the terminal starts at 65%, and its text gets lighter as the background fades.
 
-In other apps, the clear letters of the tour come from Clear Text, an experimental Hyprland plugin of ours that is not released yet. Without it, the slider fades the whole window, text included, up to 50%.
+In other apps, the clear letters of the tour come from [Clear Text](https://github.com/RootArtisan/hypr-clear-text), an experimental Hyprland plugin of ours. Read its warnings before you install it. Without it, the slider fades the whole window, text included, up to 50%.
 
 ## If something goes wrong
 
