@@ -80,4 +80,8 @@ Open an issue with the output of `omarchy version` and a picture of the screen. 
 
 ## Credits
 
-**Backgrounds generated with AI: images by Nano Banana Pro (Google), animation by Kling AI, via fal.ai.** Colours by RootArtisan.
+**Backgrounds generated with AI: images by Nano Banana Pro (Google), animation by Kling AI, via fal.ai.** Colours by [@root.artisan](https://www.instagram.com/root.artisan/).
+
+## Follow us
+
+New themes and tools, in short films: [@root.artisan on Instagram](https://www.instagram.com/root.artisan/).
