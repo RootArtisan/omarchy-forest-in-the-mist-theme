@@ -74,9 +74,9 @@ omarchy theme set everforest
 omarchy theme remove forest-in-the-mist
 ```
 
-## Report a problem
+## Report a bug
 
-Open an issue with the output of `omarchy version` and a picture of the screen. Check the picture for anything personal first.
+[Report a bug](https://github.com/RootArtisan/omarchy-forest-in-the-mist-theme/issues/new?template=bug.yml) with the output of `omarchy version` and a picture of the screen. Check the picture for anything personal first.
 
 ## Credits
 
