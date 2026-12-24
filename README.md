@@ -2,7 +2,7 @@
 
 A warm, dark Omarchy theme: soft sunrise colours over a misty forest where a stag, two deer and a bear pass by.
 
-![Preview](preview.png)
+![Forest at sunrise](backgrounds/1-forest-at-sunrise.jpg)
 
 ## Tour
 
@@ -53,7 +53,9 @@ battery_mode = "poster"
 
 ## Terminal transparency
 
-The preview shows the terminal partly see-through. A theme cannot set this by itself; the slider in the bar is a separate plugin made for it, [Window transparency](https://github.com/RootArtisan/omarchy-window-transparency). With the plugin on, the terminal starts at 65%, and its text gets lighter as the background fades.
+The picture below shows the terminal partly see-through. A theme cannot set this by itself; the slider in the bar is a separate plugin made for it, [Window transparency](https://github.com/RootArtisan/omarchy-window-transparency). With the plugin on, the terminal starts at 65%, and its text gets lighter as the background fades.
+
+![The theme in use](preview.png)
 
 In other apps, the clear letters of the tour come from [Clear Text](https://github.com/RootArtisan/hypr-clear-text), an experimental Hyprland plugin of ours. Read its warnings before you install it. Without it, the slider fades the whole window, text included, up to 50%.
 
