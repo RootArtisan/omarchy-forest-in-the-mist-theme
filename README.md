@@ -8,7 +8,7 @@ A warm, dark Omarchy theme: soft sunrise colours over a misty forest where a sta
 
 [![Watch the tour, 2 minutes 44 seconds](tour/2-stag-claude-terminal.jpg)](https://youtu.be/ED8dt9lBlJ0)
 
-*Click the picture to watch it on [YouTube](https://youtu.be/ED8dt9lBlJ0), or open [the film file](tour/tour.mp4) (2:44, no sound): the five landscapes, the slider at work in Claude Code, ordinary transparency next to Clear Text, ten apps and pages, and the colors.*
+*Click the picture to watch it on [YouTube](https://youtu.be/ED8dt9lBlJ0), or open [the film file](tour/tour.mp4) (2:44, with sound): the five landscapes, the slider at work in Claude Code, ordinary transparency next to Clear Text, ten apps and pages, and the colors.*
 
 | | |
 |---|---|
