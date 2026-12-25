@@ -87,3 +87,5 @@ omarchy theme remove forest-in-the-mist
 ## Follow us
 
 New themes and tools, in short films: [@root.artisan on Instagram](https://www.instagram.com/root.artisan/).
+
+See this theme in motion, and our other themes: [rootartisan.com](https://rootartisan.com/forest-in-the-mist)
